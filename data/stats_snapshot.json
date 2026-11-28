@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "204fd41305f8cc15e44fa46affb16addeb468c61ccb221179e1d5ff19257669f",
-  "last_updated": "2026-11-27",
+  "content_hash": "0d7a7294ac8efbf69eb45100a87377ebf03558b63ca17fe143460c8ec450eaa3",
+  "last_updated": "2026-11-28",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -1886,6 +1886,11 @@
           "date": "2026-11-27",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "level": 0
         }
       ],
       "top_repos": [
@@ -1895,7 +1900,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-11-26T21:45:40Z",
+          "pushed_at": "2026-11-27T21:29:21Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1971,7 +1976,7 @@
       "easy": 354,
       "medium": 260,
       "hard": 13,
-      "profile_ranking": 133820,
+      "profile_ranking": 133876,
       "streak": 365,
       "total_active_days": 365,
       "contests_attended": 79,
@@ -1979,6 +1984,12 @@
       "contest_global_ranking": 109346,
       "top_percentage": 12.45,
       "recent_submissions": [
+        {
+          "title": "Left and Right Sum Differences",
+          "slug": "left-and-right-sum-differences",
+          "url": "https://leetcode.com/problems/left-and-right-sum-differences/",
+          "date": "2026-11-28"
+        },
         {
           "title": "Maximum Number of Items From Sale I",
           "slug": "maximum-number-of-items-from-sale-i",
@@ -2001,12 +2012,6 @@
           "title": "Replace Words",
           "slug": "replace-words",
           "url": "https://leetcode.com/problems/replace-words/",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Minimum Sum of Squared Difference",
-          "slug": "minimum-sum-of-squared-difference",
-          "url": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
           "date": "2026-11-25"
         }
       ]
@@ -4015,6 +4020,11 @@
           "date": "2026-11-27",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "level": 0
         }
       ]
     },
@@ -4026,7 +4036,7 @@
         "easy": 354,
         "medium": 260,
         "hard": 13,
-        "profile_ranking": 133820,
+        "profile_ranking": 133876,
         "streak": 365,
         "total_active_days": 365,
         "contests_attended": 79,
@@ -4034,6 +4044,12 @@
         "contest_global_ranking": 109346,
         "top_percentage": 12.45,
         "recent_submissions": [
+          {
+            "title": "Left and Right Sum Differences",
+            "slug": "left-and-right-sum-differences",
+            "url": "https://leetcode.com/problems/left-and-right-sum-differences/",
+            "date": "2026-11-28"
+          },
           {
             "title": "Maximum Number of Items From Sale I",
             "slug": "maximum-number-of-items-from-sale-i",
@@ -4056,12 +4072,6 @@
             "title": "Replace Words",
             "slug": "replace-words",
             "url": "https://leetcode.com/problems/replace-words/",
-            "date": "2026-11-25"
-          },
-          {
-            "title": "Minimum Sum of Squared Difference",
-            "slug": "minimum-sum-of-squared-difference",
-            "url": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
             "date": "2026-11-25"
           }
         ]
