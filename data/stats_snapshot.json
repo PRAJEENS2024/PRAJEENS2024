@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "0d7a7294ac8efbf69eb45100a87377ebf03558b63ca17fe143460c8ec450eaa3",
-  "last_updated": "2026-11-28",
+  "content_hash": "62a1d31a2a07ba854a64d38559e4696bfd94a27ee08fb209a19cf43b58931c08",
+  "last_updated": "2026-11-29",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -37,41 +37,6 @@
         "Shell": 605
       },
       "calendar_days": [
-        {
-          "date": "2025-11-23",
-          "count": 4,
-          "level": 2
-        },
-        {
-          "date": "2025-11-24",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "level": 0
-        },
         {
           "date": "2025-11-30",
           "count": 0,
@@ -1891,6 +1856,11 @@
           "date": "2026-11-28",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "level": 0
         }
       ],
       "top_repos": [
@@ -1900,7 +1870,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-11-27T21:29:21Z",
+          "pushed_at": "2026-11-28T20:23:30Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1972,11 +1942,11 @@
     },
     "leetcode": {
       "username": "PRAJEEN24",
-      "total_solved": 627,
+      "total_solved": 628,
       "easy": 354,
       "medium": 260,
-      "hard": 13,
-      "profile_ranking": 133876,
+      "hard": 14,
+      "profile_ranking": 133960,
       "streak": 365,
       "total_active_days": 365,
       "contests_attended": 79,
@@ -1984,6 +1954,12 @@
       "contest_global_ranking": 109346,
       "top_percentage": 12.45,
       "recent_submissions": [
+        {
+          "title": "Process Restricted Friend Requests",
+          "slug": "process-restricted-friend-requests",
+          "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
+          "date": "2026-11-29"
+        },
         {
           "title": "Left and Right Sum Differences",
           "slug": "left-and-right-sum-differences",
@@ -2007,12 +1983,6 @@
           "slug": "stone-removal-game",
           "url": "https://leetcode.com/problems/stone-removal-game/",
           "date": "2026-11-26"
-        },
-        {
-          "title": "Replace Words",
-          "slug": "replace-words",
-          "url": "https://leetcode.com/problems/replace-words/",
-          "date": "2026-11-25"
         }
       ]
     },
@@ -2079,7 +2049,7 @@
       "reviews": 0,
       "current_streak": 0,
       "longest_streak": 9,
-      "active_days": 64,
+      "active_days": 62,
       "monthly_contributions": [
         {
           "month": "2026-06",
@@ -2172,41 +2142,6 @@
       ],
       "calendar_days": [
         {
-          "date": "2025-11-23",
-          "count": 4,
-          "level": 2
-        },
-        {
-          "date": "2025-11-24",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "level": 0
-        },
-        {
           "date": "2025-11-30",
           "count": 0,
           "level": 0
@@ -4025,18 +3960,23 @@
           "date": "2026-11-28",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "level": 0
         }
       ]
     },
     "coding": {
-      "verified_solved_total": 2698,
+      "verified_solved_total": 2699,
       "leetcode": {
         "username": "PRAJEEN24",
-        "total_solved": 627,
+        "total_solved": 628,
         "easy": 354,
         "medium": 260,
-        "hard": 13,
-        "profile_ranking": 133876,
+        "hard": 14,
+        "profile_ranking": 133960,
         "streak": 365,
         "total_active_days": 365,
         "contests_attended": 79,
@@ -4044,6 +3984,12 @@
         "contest_global_ranking": 109346,
         "top_percentage": 12.45,
         "recent_submissions": [
+          {
+            "title": "Process Restricted Friend Requests",
+            "slug": "process-restricted-friend-requests",
+            "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
+            "date": "2026-11-29"
+          },
           {
             "title": "Left and Right Sum Differences",
             "slug": "left-and-right-sum-differences",
@@ -4067,12 +4013,6 @@
             "slug": "stone-removal-game",
             "url": "https://leetcode.com/problems/stone-removal-game/",
             "date": "2026-11-26"
-          },
-          {
-            "title": "Replace Words",
-            "slug": "replace-words",
-            "url": "https://leetcode.com/problems/replace-words/",
-            "date": "2026-11-25"
           }
         ]
       },
