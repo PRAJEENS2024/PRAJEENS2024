@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-11-29</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-01</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -94,7 +94,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 </p>
 
 <p align="center">
-  <strong>Verified Solved Total:</strong> <code>2,699+</code><br/><br/>
+  <strong>Verified Solved Total:</strong> <code>2,700+</code><br/><br/>
   <a href="https://leetcode.com/u/PRAJEEN24" title="LeetCode"><img src="./assets/svg/logos/leetcode.svg" width="34" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;
   <a href="https://www.skillrack.com/faces/resume.xhtml?id=515303&amp;key=3742f907d9a4a34167e0c70e8dfe04481e54470b" title="SkillRack"><img src="./assets/svg/logos/skillrack.svg" width="34" height="34" alt="SkillRack" /></a>&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/prajeens" title="CodeChef"><img src="./assets/svg/logos/codechef.svg" width="34" height="34" alt="CodeChef" /></a>&nbsp;&nbsp;
@@ -120,11 +120,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-01` | [Sort Colors](https://leetcode.com/problems/sort-colors/) |
+| `2026-11-30` | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) |
 | `2026-11-29` | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) |
 | `2026-11-28` | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) |
 | `2026-11-27` | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) |
-| `2026-11-26` | [Make The String Great](https://leetcode.com/problems/make-the-string-great/) |
-| `2026-11-26` | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---
