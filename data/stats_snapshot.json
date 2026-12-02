@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "81deb7bc7103b882df98e95128b2d41340089130c53b95b1bdbb1efe5c43ce06",
-  "last_updated": "2026-12-01",
+  "content_hash": "4f063ff2d18cbf001878545b9cffb145430d80142d54dbd4e195938c5b0690e3",
+  "last_updated": "2026-12-02",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -1871,6 +1871,11 @@
           "date": "2026-12-01",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "level": 0
         }
       ],
       "top_repos": [
@@ -1880,7 +1885,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-11-29T20:44:04Z",
+          "pushed_at": "2026-12-01T02:45:35Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1952,11 +1957,11 @@
     },
     "leetcode": {
       "username": "PRAJEEN24",
-      "total_solved": 629,
+      "total_solved": 631,
       "easy": 354,
-      "medium": 261,
+      "medium": 263,
       "hard": 14,
-      "profile_ranking": 133010,
+      "profile_ranking": 132138,
       "streak": 366,
       "total_active_days": 366,
       "contests_attended": 79,
@@ -1964,6 +1969,18 @@
       "contest_global_ranking": 109346,
       "top_percentage": 12.45,
       "recent_submissions": [
+        {
+          "title": "Customer Who Visited but Did Not Make Any Transactions",
+          "slug": "customer-who-visited-but-did-not-make-any-transactions",
+          "url": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Smallest String With Swaps",
+          "slug": "smallest-string-with-swaps",
+          "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
+          "date": "2026-12-02"
+        },
         {
           "title": "Sort Colors",
           "slug": "sort-colors",
@@ -1981,18 +1998,6 @@
           "slug": "process-restricted-friend-requests",
           "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
           "date": "2026-11-29"
-        },
-        {
-          "title": "Left and Right Sum Differences",
-          "slug": "left-and-right-sum-differences",
-          "url": "https://leetcode.com/problems/left-and-right-sum-differences/",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Maximum Number of Items From Sale I",
-          "slug": "maximum-number-of-items-from-sale-i",
-          "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -3985,18 +3990,23 @@
           "date": "2026-12-01",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "level": 0
         }
       ]
     },
     "coding": {
-      "verified_solved_total": 2700,
+      "verified_solved_total": 2702,
       "leetcode": {
         "username": "PRAJEEN24",
-        "total_solved": 629,
+        "total_solved": 631,
         "easy": 354,
-        "medium": 261,
+        "medium": 263,
         "hard": 14,
-        "profile_ranking": 133010,
+        "profile_ranking": 132138,
         "streak": 366,
         "total_active_days": 366,
         "contests_attended": 79,
@@ -4004,6 +4014,18 @@
         "contest_global_ranking": 109346,
         "top_percentage": 12.45,
         "recent_submissions": [
+          {
+            "title": "Customer Who Visited but Did Not Make Any Transactions",
+            "slug": "customer-who-visited-but-did-not-make-any-transactions",
+            "url": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/",
+            "date": "2026-12-02"
+          },
+          {
+            "title": "Smallest String With Swaps",
+            "slug": "smallest-string-with-swaps",
+            "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
+            "date": "2026-12-02"
+          },
           {
             "title": "Sort Colors",
             "slug": "sort-colors",
@@ -4021,18 +4043,6 @@
             "slug": "process-restricted-friend-requests",
             "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
             "date": "2026-11-29"
-          },
-          {
-            "title": "Left and Right Sum Differences",
-            "slug": "left-and-right-sum-differences",
-            "url": "https://leetcode.com/problems/left-and-right-sum-differences/",
-            "date": "2026-11-28"
-          },
-          {
-            "title": "Maximum Number of Items From Sale I",
-            "slug": "maximum-number-of-items-from-sale-i",
-            "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
-            "date": "2026-11-27"
           }
         ]
       },
