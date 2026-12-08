@@ -120,11 +120,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-08` | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) |
+| `2026-12-08` | [Single Number](https://leetcode.com/problems/single-number/) |
+| `2026-12-08` | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) |
+| `2026-12-08` | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
 | `2026-12-07` | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) |
-| `2026-12-07` | [Find Followers Count](https://leetcode.com/problems/find-followers-count/) |
-| `2026-12-07` | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) |
-| `2026-12-06` | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) |
-| `2026-12-05` | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---

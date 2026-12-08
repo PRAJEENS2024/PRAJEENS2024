@@ -39,7 +39,7 @@
   <text x="426" y="216" text-anchor="end" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">15</text>
 
   <line x1="22" y1="238" x2="426" y2="238" stroke="#21262D"/>
-  <text x="22" y="262" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">streak=365d  ·  rank=#130,065</text>
+  <text x="22" y="262" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">streak=365d  ·  rank=#130,151</text>
 
   <!-- Right Top: SkillRack -->
   <g transform="translate(468.0, 56.0) scale(0.7500)" fill="#38BDF8"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2.6 14.6L5.8 12l3.6-3.6 1.4 1.4L8.6 12l2.2 2.2-1.4 1.4zm5.2 0l-1.4-1.4 2.2-2.2-2.2-2.2 1.4-1.4 3.6 3.6-3.6 3.6z"/></g>
