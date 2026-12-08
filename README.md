@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-06</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-08</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -94,7 +94,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 </p>
 
 <p align="center">
-  <strong>Verified Solved Total:</strong> <code>2,706+</code><br/><br/>
+  <strong>Verified Solved Total:</strong> <code>2,707+</code><br/><br/>
   <a href="https://leetcode.com/u/PRAJEEN24" title="LeetCode"><img src="./assets/svg/logos/leetcode.svg" width="34" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;
   <a href="https://www.skillrack.com/faces/resume.xhtml?id=515303&amp;key=3742f907d9a4a34167e0c70e8dfe04481e54470b" title="SkillRack"><img src="./assets/svg/logos/skillrack.svg" width="34" height="34" alt="SkillRack" /></a>&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/prajeens" title="CodeChef"><img src="./assets/svg/logos/codechef.svg" width="34" height="34" alt="CodeChef" /></a>&nbsp;&nbsp;
@@ -120,11 +120,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-07` | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) |
+| `2026-12-07` | [Find Followers Count](https://leetcode.com/problems/find-followers-count/) |
+| `2026-12-07` | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | `2026-12-06` | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) |
 | `2026-12-05` | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) |
-| `2026-12-04` | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) |
-| `2026-12-04` | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) |
-| `2026-12-03` | [Article Views I](https://leetcode.com/problems/article-views-i/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---
