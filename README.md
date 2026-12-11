@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-10</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-11</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -94,7 +94,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 </p>
 
 <p align="center">
-  <strong>Verified Solved Total:</strong> <code>2,707+</code><br/><br/>
+  <strong>Verified Solved Total:</strong> <code>2,708+</code><br/><br/>
   <a href="https://leetcode.com/u/PRAJEEN24" title="LeetCode"><img src="./assets/svg/logos/leetcode.svg" width="34" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;
   <a href="https://www.skillrack.com/faces/resume.xhtml?id=515303&amp;key=3742f907d9a4a34167e0c70e8dfe04481e54470b" title="SkillRack"><img src="./assets/svg/logos/skillrack.svg" width="34" height="34" alt="SkillRack" /></a>&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/prajeens" title="CodeChef"><img src="./assets/svg/logos/codechef.svg" width="34" height="34" alt="CodeChef" /></a>&nbsp;&nbsp;
@@ -120,11 +120,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-11` | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) |
+| `2026-12-10` | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) |
 | `2026-12-09` | [Remove Element](https://leetcode.com/problems/remove-element/) |
 | `2026-12-08` | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) |
 | `2026-12-08` | [Single Number](https://leetcode.com/problems/single-number/) |
-| `2026-12-08` | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) |
-| `2026-12-08` | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---

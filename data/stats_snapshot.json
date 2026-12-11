@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "7213e08443f84f2281e39fb8971a6fb5a4306f01a8c69ab336d22f7434220d5a",
-  "last_updated": "2026-12-10",
+  "content_hash": "0024b75db98269dba39d9e0602647a478095050175939c571ba3ed91b8a88c23",
+  "last_updated": "2026-12-11",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -1881,6 +1881,11 @@
           "date": "2026-12-10",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0,
+          "level": 0
         }
       ],
       "top_repos": [
@@ -1890,7 +1895,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-12-08T23:39:08Z",
+          "pushed_at": "2026-12-10T03:24:06Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1962,18 +1967,30 @@
     },
     "leetcode": {
       "username": "PRAJEEN24",
-      "total_solved": 636,
+      "total_solved": 637,
       "easy": 356,
-      "medium": 265,
+      "medium": 266,
       "hard": 15,
-      "profile_ranking": 130226,
-      "streak": 365,
-      "total_active_days": 365,
+      "profile_ranking": 129788,
+      "streak": 366,
+      "total_active_days": 366,
       "contests_attended": 79,
       "contest_rating": 1725,
-      "contest_global_ranking": 109520,
-      "top_percentage": 12.46,
+      "contest_global_ranking": 109810,
+      "top_percentage": 12.48,
       "recent_submissions": [
+        {
+          "title": "Subsequence After One Replacement",
+          "slug": "subsequence-after-one-replacement",
+          "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Replace Elements in an Array",
+          "slug": "replace-elements-in-an-array",
+          "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+          "date": "2026-12-10"
+        },
         {
           "title": "Remove Element",
           "slug": "remove-element",
@@ -1990,18 +2007,6 @@
           "title": "Single Number",
           "slug": "single-number",
           "url": "https://leetcode.com/problems/single-number/",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Container With Most Water",
-          "slug": "container-with-most-water",
-          "url": "https://leetcode.com/problems/container-with-most-water/",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Two Sum II - Input Array Is Sorted",
-          "slug": "two-sum-ii-input-array-is-sorted",
-          "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
           "date": "2026-12-08"
         }
       ]
@@ -4005,25 +4010,42 @@
           "date": "2026-12-10",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0,
+          "level": 0
         }
       ]
     },
     "coding": {
-      "verified_solved_total": 2707,
+      "verified_solved_total": 2708,
       "leetcode": {
         "username": "PRAJEEN24",
-        "total_solved": 636,
+        "total_solved": 637,
         "easy": 356,
-        "medium": 265,
+        "medium": 266,
         "hard": 15,
-        "profile_ranking": 130226,
-        "streak": 365,
-        "total_active_days": 365,
+        "profile_ranking": 129788,
+        "streak": 366,
+        "total_active_days": 366,
         "contests_attended": 79,
         "contest_rating": 1725,
-        "contest_global_ranking": 109520,
-        "top_percentage": 12.46,
+        "contest_global_ranking": 109810,
+        "top_percentage": 12.48,
         "recent_submissions": [
+          {
+            "title": "Subsequence After One Replacement",
+            "slug": "subsequence-after-one-replacement",
+            "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+            "date": "2026-12-11"
+          },
+          {
+            "title": "Replace Elements in an Array",
+            "slug": "replace-elements-in-an-array",
+            "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+            "date": "2026-12-10"
+          },
           {
             "title": "Remove Element",
             "slug": "remove-element",
@@ -4040,18 +4062,6 @@
             "title": "Single Number",
             "slug": "single-number",
             "url": "https://leetcode.com/problems/single-number/",
-            "date": "2026-12-08"
-          },
-          {
-            "title": "Container With Most Water",
-            "slug": "container-with-most-water",
-            "url": "https://leetcode.com/problems/container-with-most-water/",
-            "date": "2026-12-08"
-          },
-          {
-            "title": "Two Sum II - Input Array Is Sorted",
-            "slug": "two-sum-ii-input-array-is-sorted",
-            "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
             "date": "2026-12-08"
           }
         ]
