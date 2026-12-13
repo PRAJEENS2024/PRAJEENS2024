@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "3baf1bf66292b861e455e632f72bbfefc336e03ea7d206ce2a96df5530f0dfdc",
-  "last_updated": "2026-12-12",
+  "content_hash": "62082fa6f938d88d1445a23d614f62bf7d0e79352cc768b2873f895eea33bb47",
+  "last_updated": "2026-12-13",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -37,41 +37,6 @@
         "Shell": 605
       },
       "calendar_days": [
-        {
-          "date": "2025-12-07",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 4,
-          "level": 2
-        },
-        {
-          "date": "2025-12-09",
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2025-12-10",
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2025-12-11",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0,
-          "level": 0
-        },
         {
           "date": "2025-12-14",
           "count": 0,
@@ -1891,6 +1856,11 @@
           "date": "2026-12-12",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-13",
+          "count": 0,
+          "level": 0
         }
       ],
       "top_repos": [
@@ -1900,7 +1870,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-12-11T06:00:21Z",
+          "pushed_at": "2026-12-12T05:59:27Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1976,9 +1946,9 @@
       "easy": 356,
       "medium": 267,
       "hard": 15,
-      "profile_ranking": 129856,
-      "streak": 366,
-      "total_active_days": 366,
+      "profile_ranking": 129398,
+      "streak": 365,
+      "total_active_days": 365,
       "contests_attended": 79,
       "contest_rating": 1725,
       "contest_global_ranking": 109810,
@@ -2079,7 +2049,7 @@
       "reviews": 0,
       "current_streak": 0,
       "longest_streak": 9,
-      "active_days": 56,
+      "active_days": 53,
       "monthly_contributions": [
         {
           "month": "2026-07",
@@ -2171,41 +2141,6 @@
         }
       ],
       "calendar_days": [
-        {
-          "date": "2025-12-07",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 4,
-          "level": 2
-        },
-        {
-          "date": "2025-12-09",
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2025-12-10",
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2025-12-11",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0,
-          "level": 0
-        },
         {
           "date": "2025-12-14",
           "count": 0,
@@ -4025,6 +3960,11 @@
           "date": "2026-12-12",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-13",
+          "count": 0,
+          "level": 0
         }
       ]
     },
@@ -4036,9 +3976,9 @@
         "easy": 356,
         "medium": 267,
         "hard": 15,
-        "profile_ranking": 129856,
-        "streak": 366,
-        "total_active_days": 366,
+        "profile_ranking": 129398,
+        "streak": 365,
+        "total_active_days": 365,
         "contests_attended": 79,
         "contest_rating": 1725,
         "contest_global_ranking": 109810,
