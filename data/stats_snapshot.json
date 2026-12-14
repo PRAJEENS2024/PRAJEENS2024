@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "62082fa6f938d88d1445a23d614f62bf7d0e79352cc768b2873f895eea33bb47",
-  "last_updated": "2026-12-13",
+  "content_hash": "4b3775b7e040a4b72df1cb0f9e16962f3a694b79c87c8339bd4e807f48674c7a",
+  "last_updated": "2026-12-14",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -17,14 +17,14 @@
       "total_stars": 0,
       "total_forks": 0,
       "followers": 0,
-      "total_contributions": 365,
-      "commits": 349,
+      "total_contributions": 359,
+      "commits": 344,
       "pull_requests": 0,
       "issues": 0,
       "reviews": 0,
       "languages_bytes": {
-        "Python": 476204,
-        "TypeScript": 923204,
+        "Python": 555492,
+        "TypeScript": 1055322,
         "CSS": 185139,
         "JavaScript": 376764,
         "Dockerfile": 517,
@@ -1859,6 +1859,11 @@
         },
         {
           "date": "2026-12-13",
+          "count": 3,
+          "level": 1
+        },
+        {
+          "date": "2026-12-14",
           "count": 0,
           "level": 0
         }
@@ -1870,7 +1875,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-12-12T05:59:27Z",
+          "pushed_at": "2026-12-13T04:44:30Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1880,7 +1885,7 @@
           "stars": 0,
           "forks": 0,
           "language": "TypeScript",
-          "pushed_at": "2026-11-20T06:56:41Z",
+          "pushed_at": "2026-12-13T17:45:04Z",
           "url": "https://github.com/PRAJEENS2024/ECE-Connect",
           "homepage": null
         },
@@ -1942,18 +1947,30 @@
     },
     "leetcode": {
       "username": "PRAJEEN24",
-      "total_solved": 638,
-      "easy": 356,
+      "total_solved": 639,
+      "easy": 357,
       "medium": 267,
       "hard": 15,
-      "profile_ranking": 129398,
-      "streak": 365,
-      "total_active_days": 365,
+      "profile_ranking": 129017,
+      "streak": 366,
+      "total_active_days": 366,
       "contests_attended": 79,
       "contest_rating": 1725,
       "contest_global_ranking": 109810,
       "top_percentage": 12.48,
       "recent_submissions": [
+        {
+          "title": "Recyclable and Low Fat Products",
+          "slug": "recyclable-and-low-fat-products",
+          "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Replace All Digits with Characters",
+          "slug": "replace-all-digits-with-characters",
+          "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+          "date": "2026-12-13"
+        },
         {
           "title": "Maximum Product of Three Elements After One Replacement",
           "slug": "maximum-product-of-three-elements-after-one-replacement",
@@ -1971,18 +1988,6 @@
           "slug": "replace-elements-in-an-array",
           "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
           "date": "2026-12-10"
-        },
-        {
-          "title": "Remove Element",
-          "slug": "remove-element",
-          "url": "https://leetcode.com/problems/remove-element/",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Number of 1 Bits",
-          "slug": "number-of-1-bits",
-          "url": "https://leetcode.com/problems/number-of-1-bits/",
-          "date": "2026-12-08"
         }
       ]
     },
@@ -2042,14 +2047,14 @@
       "total_stars": 0,
       "total_forks": 0,
       "followers": 0,
-      "total_contributions": 365,
-      "commits": 349,
+      "total_contributions": 359,
+      "commits": 344,
       "pull_requests": 0,
       "issues": 0,
       "reviews": 0,
-      "current_streak": 0,
+      "current_streak": 1,
       "longest_streak": 9,
-      "active_days": 53,
+      "active_days": 54,
       "monthly_contributions": [
         {
           "month": "2026-07",
@@ -2079,38 +2084,38 @@
         {
           "month": "2026-12",
           "label": "Dec",
-          "count": 0
+          "count": 3
         }
       ],
       "top_languages": [
         {
           "name": "TypeScript",
-          "bytes": 923204,
-          "percent": 41.2,
+          "bytes": 1055322,
+          "percent": 43.0,
           "color": "#3178C6"
         },
         {
           "name": "Python",
-          "bytes": 476204,
-          "percent": 21.2,
+          "bytes": 555492,
+          "percent": 22.6,
           "color": "#3572A5"
         },
         {
           "name": "JavaScript",
           "bytes": 376764,
-          "percent": 16.8,
+          "percent": 15.4,
           "color": "#F1E05A"
         },
         {
           "name": "HTML",
           "bytes": 276158,
-          "percent": 12.3,
+          "percent": 11.3,
           "color": "#E34C26"
         },
         {
           "name": "CSS",
           "bytes": 185139,
-          "percent": 8.3,
+          "percent": 7.5,
           "color": "#563D7C"
         },
         {
@@ -3963,27 +3968,44 @@
         },
         {
           "date": "2026-12-13",
+          "count": 3,
+          "level": 1
+        },
+        {
+          "date": "2026-12-14",
           "count": 0,
           "level": 0
         }
       ]
     },
     "coding": {
-      "verified_solved_total": 2709,
+      "verified_solved_total": 2710,
       "leetcode": {
         "username": "PRAJEEN24",
-        "total_solved": 638,
-        "easy": 356,
+        "total_solved": 639,
+        "easy": 357,
         "medium": 267,
         "hard": 15,
-        "profile_ranking": 129398,
-        "streak": 365,
-        "total_active_days": 365,
+        "profile_ranking": 129017,
+        "streak": 366,
+        "total_active_days": 366,
         "contests_attended": 79,
         "contest_rating": 1725,
         "contest_global_ranking": 109810,
         "top_percentage": 12.48,
         "recent_submissions": [
+          {
+            "title": "Recyclable and Low Fat Products",
+            "slug": "recyclable-and-low-fat-products",
+            "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+            "date": "2026-12-14"
+          },
+          {
+            "title": "Replace All Digits with Characters",
+            "slug": "replace-all-digits-with-characters",
+            "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+            "date": "2026-12-13"
+          },
           {
             "title": "Maximum Product of Three Elements After One Replacement",
             "slug": "maximum-product-of-three-elements-after-one-replacement",
@@ -4001,18 +4023,6 @@
             "slug": "replace-elements-in-an-array",
             "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
             "date": "2026-12-10"
-          },
-          {
-            "title": "Remove Element",
-            "slug": "remove-element",
-            "url": "https://leetcode.com/problems/remove-element/",
-            "date": "2026-12-09"
-          },
-          {
-            "title": "Number of 1 Bits",
-            "slug": "number-of-1-bits",
-            "url": "https://leetcode.com/problems/number-of-1-bits/",
-            "date": "2026-12-08"
           }
         ]
       },
