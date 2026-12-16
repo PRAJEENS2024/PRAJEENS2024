@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_hash": "d5a3884ec98e764c1cf1fed491b303e8c2eae7709e80d6ffb5117e1f21478ace",
+  "content_hash": "7ffd61603137b5838db4d6a52bc91f17fbcfd78a8380e58c409071d8c695a530",
   "last_updated": "2026-12-16",
   "fetch_status": {
     "github": "live",
@@ -13,20 +13,20 @@
     "github": {
       "source": "github_graphql",
       "username": "PRAJEENS2024",
-      "public_repos": 20,
+      "public_repos": 21,
       "total_stars": 0,
       "total_forks": 0,
       "followers": 0,
-      "total_contributions": 359,
-      "commits": 344,
+      "total_contributions": 456,
+      "commits": 440,
       "pull_requests": 0,
       "issues": 0,
       "reviews": 0,
       "languages_bytes": {
+        "TypeScript": 1455117,
+        "CSS": 188793,
+        "JavaScript": 377369,
         "Python": 555492,
-        "TypeScript": 1055322,
-        "CSS": 185139,
-        "JavaScript": 376764,
         "Dockerfile": 517,
         "HTML": 276158,
         "PowerShell": 2483,
@@ -45,7 +45,7 @@
         {
           "date": "2025-12-15",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2025-12-16",
@@ -55,7 +55,7 @@
         {
           "date": "2025-12-17",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2025-12-18",
@@ -260,7 +260,7 @@
         {
           "date": "2026-01-27",
           "count": 9,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-01-28",
@@ -275,7 +275,7 @@
         {
           "date": "2026-01-30",
           "count": 5,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-01-31",
@@ -375,7 +375,7 @@
         {
           "date": "2026-02-19",
           "count": 13,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-02-20",
@@ -520,7 +520,7 @@
         {
           "date": "2026-03-20",
           "count": 12,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-03-21",
@@ -615,12 +615,12 @@
         {
           "date": "2026-04-08",
           "count": 44,
-          "level": 4
+          "level": 2
         },
         {
           "date": "2026-04-09",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-04-10",
@@ -785,7 +785,7 @@
         {
           "date": "2026-05-12",
           "count": 7,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-13",
@@ -795,7 +795,7 @@
         {
           "date": "2026-05-14",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-05-15",
@@ -850,12 +850,12 @@
         {
           "date": "2026-05-25",
           "count": 8,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-26",
           "count": 7,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-27",
@@ -865,12 +865,12 @@
         {
           "date": "2026-05-28",
           "count": 8,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-29",
           "count": 10,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-05-30",
@@ -895,7 +895,7 @@
         {
           "date": "2026-06-03",
           "count": 10,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-06-04",
@@ -920,7 +920,7 @@
         {
           "date": "2026-06-08",
           "count": 6,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-06-09",
@@ -935,7 +935,7 @@
         {
           "date": "2026-06-11",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-06-12",
@@ -1165,7 +1165,7 @@
         {
           "date": "2026-07-27",
           "count": 10,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-07-28",
@@ -1175,12 +1175,12 @@
         {
           "date": "2026-07-29",
           "count": 11,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-07-30",
           "count": 7,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-07-31",
@@ -1355,7 +1355,7 @@
         {
           "date": "2026-09-03",
           "count": 54,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-09-04",
@@ -1395,7 +1395,7 @@
         {
           "date": "2026-09-11",
           "count": 13,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-09-12",
@@ -1535,7 +1535,7 @@
         {
           "date": "2026-10-09",
           "count": 38,
-          "level": 4
+          "level": 2
         },
         {
           "date": "2026-10-10",
@@ -1575,7 +1575,7 @@
         {
           "date": "2026-10-17",
           "count": 6,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-10-18",
@@ -1745,7 +1745,7 @@
         {
           "date": "2026-11-20",
           "count": 5,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-11-21",
@@ -1874,18 +1874,28 @@
         },
         {
           "date": "2026-12-16",
-          "count": 0,
-          "level": 0
+          "count": 97,
+          "level": 4
         }
       ],
       "top_repos": [
+        {
+          "name": "swiggy-campussquad",
+          "description": null,
+          "stars": 0,
+          "forks": 0,
+          "language": "TypeScript",
+          "pushed_at": "2026-12-16T10:08:30Z",
+          "url": "https://github.com/PRAJEENS2024/swiggy-campussquad",
+          "homepage": null
+        },
         {
           "name": "PRAJEENS2024",
           "description": null,
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-12-15T10:11:39Z",
+          "pushed_at": "2026-12-16T06:01:45Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1928,19 +1938,15 @@
           "pushed_at": "2026-07-30T05:14:40Z",
           "url": "https://github.com/PRAJEENS2024/Multi-AI-Deliberation-Agent",
           "homepage": null
-        },
-        {
-          "name": "Flight-Delay-Prediction",
-          "description": null,
-          "stars": 0,
-          "forks": 0,
-          "language": "HTML",
-          "pushed_at": "2026-06-12T14:25:38Z",
-          "url": "https://github.com/PRAJEENS2024/Flight-Delay-Prediction",
-          "homepage": null
         }
       ],
       "recent_events": [
+        {
+          "date": "2026-12-16",
+          "repo": "PRAJEENS2024/swiggy-campussquad",
+          "action": "Pushed updates",
+          "url": "https://github.com/PRAJEENS2024/swiggy-campussquad"
+        },
         {
           "date": "2026-12-13",
           "repo": "PRAJEENS2024/ECE-Connect",
@@ -1967,7 +1973,7 @@
       "easy": 357,
       "medium": 268,
       "hard": 15,
-      "profile_ranking": 129158,
+      "profile_ranking": 128737,
       "streak": 365,
       "total_active_days": 365,
       "contests_attended": 79,
@@ -1975,6 +1981,12 @@
       "contest_global_ranking": 109810,
       "top_percentage": 12.48,
       "recent_submissions": [
+        {
+          "title": "Replace Employee ID With The Unique Identifier",
+          "slug": "replace-employee-id-with-the-unique-identifier",
+          "url": "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/",
+          "date": "2026-12-16"
+        },
         {
           "title": "Find All Groups of Farmland",
           "slug": "find-all-groups-of-farmland",
@@ -1997,12 +2009,6 @@
           "title": "Big Countries",
           "slug": "big-countries",
           "url": "https://leetcode.com/problems/big-countries/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Find Customer Referee",
-          "slug": "find-customer-referee",
-          "url": "https://leetcode.com/problems/find-customer-referee/",
           "date": "2026-12-15"
         }
       ]
@@ -2059,18 +2065,18 @@
     "github": {
       "username": "PRAJEENS2024",
       "source": "github_graphql",
-      "public_repos": 20,
+      "public_repos": 21,
       "total_stars": 0,
       "total_forks": 0,
       "followers": 0,
-      "total_contributions": 359,
-      "commits": 344,
+      "total_contributions": 456,
+      "commits": 440,
       "pull_requests": 0,
       "issues": 0,
       "reviews": 0,
-      "current_streak": 0,
+      "current_streak": 1,
       "longest_streak": 9,
-      "active_days": 54,
+      "active_days": 55,
       "monthly_contributions": [
         {
           "month": "2026-07",
@@ -2100,38 +2106,38 @@
         {
           "month": "2026-12",
           "label": "Dec",
-          "count": 3
+          "count": 100
         }
       ],
       "top_languages": [
         {
           "name": "TypeScript",
-          "bytes": 1055322,
-          "percent": 43.0,
+          "bytes": 1455117,
+          "percent": 50.9,
           "color": "#3178C6"
         },
         {
           "name": "Python",
           "bytes": 555492,
-          "percent": 22.6,
+          "percent": 19.4,
           "color": "#3572A5"
         },
         {
           "name": "JavaScript",
-          "bytes": 376764,
-          "percent": 15.4,
+          "bytes": 377369,
+          "percent": 13.2,
           "color": "#F1E05A"
         },
         {
           "name": "HTML",
           "bytes": 276158,
-          "percent": 11.3,
+          "percent": 9.7,
           "color": "#E34C26"
         },
         {
           "name": "CSS",
-          "bytes": 185139,
-          "percent": 7.5,
+          "bytes": 188793,
+          "percent": 6.6,
           "color": "#563D7C"
         },
         {
@@ -2148,6 +2154,12 @@
         }
       ],
       "recent_events": [
+        {
+          "date": "2026-12-16",
+          "repo": "PRAJEENS2024/swiggy-campussquad",
+          "action": "Pushed updates",
+          "url": "https://github.com/PRAJEENS2024/swiggy-campussquad"
+        },
         {
           "date": "2026-12-13",
           "repo": "PRAJEENS2024/ECE-Connect",
@@ -2176,7 +2188,7 @@
         {
           "date": "2025-12-15",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2025-12-16",
@@ -2186,7 +2198,7 @@
         {
           "date": "2025-12-17",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2025-12-18",
@@ -2391,7 +2403,7 @@
         {
           "date": "2026-01-27",
           "count": 9,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-01-28",
@@ -2406,7 +2418,7 @@
         {
           "date": "2026-01-30",
           "count": 5,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-01-31",
@@ -2506,7 +2518,7 @@
         {
           "date": "2026-02-19",
           "count": 13,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-02-20",
@@ -2651,7 +2663,7 @@
         {
           "date": "2026-03-20",
           "count": 12,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-03-21",
@@ -2746,12 +2758,12 @@
         {
           "date": "2026-04-08",
           "count": 44,
-          "level": 4
+          "level": 2
         },
         {
           "date": "2026-04-09",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-04-10",
@@ -2916,7 +2928,7 @@
         {
           "date": "2026-05-12",
           "count": 7,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-13",
@@ -2926,7 +2938,7 @@
         {
           "date": "2026-05-14",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-05-15",
@@ -2981,12 +2993,12 @@
         {
           "date": "2026-05-25",
           "count": 8,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-26",
           "count": 7,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-27",
@@ -2996,12 +3008,12 @@
         {
           "date": "2026-05-28",
           "count": 8,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-05-29",
           "count": 10,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-05-30",
@@ -3026,7 +3038,7 @@
         {
           "date": "2026-06-03",
           "count": 10,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-06-04",
@@ -3051,7 +3063,7 @@
         {
           "date": "2026-06-08",
           "count": 6,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-06-09",
@@ -3066,7 +3078,7 @@
         {
           "date": "2026-06-11",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-06-12",
@@ -3296,7 +3308,7 @@
         {
           "date": "2026-07-27",
           "count": 10,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-07-28",
@@ -3306,12 +3318,12 @@
         {
           "date": "2026-07-29",
           "count": 11,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-07-30",
           "count": 7,
-          "level": 3
+          "level": 1
         },
         {
           "date": "2026-07-31",
@@ -3486,7 +3498,7 @@
         {
           "date": "2026-09-03",
           "count": 54,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-09-04",
@@ -3526,7 +3538,7 @@
         {
           "date": "2026-09-11",
           "count": 13,
-          "level": 4
+          "level": 1
         },
         {
           "date": "2026-09-12",
@@ -3666,7 +3678,7 @@
         {
           "date": "2026-10-09",
           "count": 38,
-          "level": 4
+          "level": 2
         },
         {
           "date": "2026-10-10",
@@ -3706,7 +3718,7 @@
         {
           "date": "2026-10-17",
           "count": 6,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-10-18",
@@ -3876,7 +3888,7 @@
         {
           "date": "2026-11-20",
           "count": 5,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-11-21",
@@ -4005,8 +4017,8 @@
         },
         {
           "date": "2026-12-16",
-          "count": 0,
-          "level": 0
+          "count": 97,
+          "level": 4
         }
       ]
     },
@@ -4018,7 +4030,7 @@
         "easy": 357,
         "medium": 268,
         "hard": 15,
-        "profile_ranking": 129158,
+        "profile_ranking": 128737,
         "streak": 365,
         "total_active_days": 365,
         "contests_attended": 79,
@@ -4026,6 +4038,12 @@
         "contest_global_ranking": 109810,
         "top_percentage": 12.48,
         "recent_submissions": [
+          {
+            "title": "Replace Employee ID With The Unique Identifier",
+            "slug": "replace-employee-id-with-the-unique-identifier",
+            "url": "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/",
+            "date": "2026-12-16"
+          },
           {
             "title": "Find All Groups of Farmland",
             "slug": "find-all-groups-of-farmland",
@@ -4048,12 +4066,6 @@
             "title": "Big Countries",
             "slug": "big-countries",
             "url": "https://leetcode.com/problems/big-countries/",
-            "date": "2026-12-15"
-          },
-          {
-            "title": "Find Customer Referee",
-            "slug": "find-customer-referee",
-            "url": "https://leetcode.com/problems/find-customer-referee/",
             "date": "2026-12-15"
           }
         ]

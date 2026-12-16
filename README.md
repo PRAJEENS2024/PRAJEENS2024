@@ -113,6 +113,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Repository | Event |
 | :--- | :--- | :--- |
+| `2026-12-16` | [swiggy-campussquad](https://github.com/PRAJEENS2024/swiggy-campussquad) | Pushed updates |
 | `2026-12-13` | [ECE-Connect](https://github.com/PRAJEENS2024/ECE-Connect) | Pushed updates |
 | `2026-11-25` | [PRAJEENS2024](https://github.com/PRAJEENS2024/PRAJEENS2024) | Pushed updates |
 | `2026-11-20` | [ECE-Connect](https://github.com/PRAJEENS2024/ECE-Connect) | Pushed updates |
@@ -121,11 +122,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-16` | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) |
 | `2026-12-15` | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) |
 | `2026-12-15` | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) |
 | `2026-12-15` | [Article Views I](https://leetcode.com/problems/article-views-i/) |
 | `2026-12-15` | [Big Countries](https://leetcode.com/problems/big-countries/) |
-| `2026-12-15` | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---
