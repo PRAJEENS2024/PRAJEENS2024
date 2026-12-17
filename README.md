@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-16</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-17</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -113,10 +113,8 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Repository | Event |
 | :--- | :--- | :--- |
+| `2026-12-17` | [swiggy-campussquad](https://github.com/PRAJEENS2024/swiggy-campussquad) | Pushed updates |
 | `2026-12-16` | [swiggy-campussquad](https://github.com/PRAJEENS2024/swiggy-campussquad) | Pushed updates |
-| `2026-12-13` | [ECE-Connect](https://github.com/PRAJEENS2024/ECE-Connect) | Pushed updates |
-| `2026-11-25` | [PRAJEENS2024](https://github.com/PRAJEENS2024/PRAJEENS2024) | Pushed updates |
-| `2026-11-20` | [ECE-Connect](https://github.com/PRAJEENS2024/ECE-Connect) | Pushed updates |
 
 #### Recent LeetCode Accepted
 
