@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-18</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-19</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -94,7 +94,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 </p>
 
 <p align="center">
-  <strong>Verified Solved Total:</strong> <code>2,711+</code><br/><br/>
+  <strong>Verified Solved Total:</strong> <code>2,712+</code><br/><br/>
   <a href="https://leetcode.com/u/PRAJEEN24" title="LeetCode"><img src="./assets/svg/logos/leetcode.svg" width="34" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;
   <a href="https://www.skillrack.com/faces/resume.xhtml?id=515303&amp;key=3742f907d9a4a34167e0c70e8dfe04481e54470b" title="SkillRack"><img src="./assets/svg/logos/skillrack.svg" width="34" height="34" alt="SkillRack" /></a>&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/prajeens" title="CodeChef"><img src="./assets/svg/logos/codechef.svg" width="34" height="34" alt="CodeChef" /></a>&nbsp;&nbsp;
@@ -119,11 +119,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-19` | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) |
 | `2026-12-16` | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) |
 | `2026-12-15` | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) |
 | `2026-12-15` | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) |
 | `2026-12-15` | [Article Views I](https://leetcode.com/problems/article-views-i/) |
-| `2026-12-15` | [Big Countries](https://leetcode.com/problems/big-countries/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---
