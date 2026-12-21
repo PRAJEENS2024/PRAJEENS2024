@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_hash": "4f7d5506ae6420fd677fc7b93908f04eb0cd23185d41d00a9d3ad89003d3e005",
-  "last_updated": "2026-12-20",
+  "content_hash": "76e0732d290e353a4f6c95f8b467fc4e032635138687341090edf53c83d74e9a",
+  "last_updated": "2026-12-21",
   "fetch_status": {
     "github": "live",
     "leetcode": "live",
@@ -17,15 +17,15 @@
       "total_stars": 0,
       "total_forks": 0,
       "followers": 0,
-      "total_contributions": 602,
-      "commits": 586,
+      "total_contributions": 632,
+      "commits": 616,
       "pull_requests": 0,
       "issues": 0,
       "reviews": 0,
       "languages_bytes": {
-        "TypeScript": 1849060,
-        "CSS": 193548,
-        "JavaScript": 381656,
+        "TypeScript": 1887793,
+        "CSS": 193885,
+        "JavaScript": 382038,
         "Python": 555492,
         "Dockerfile": 517,
         "HTML": 276158,
@@ -1861,6 +1861,11 @@
           "date": "2026-12-20",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 38,
+          "level": 2
         }
       ],
       "top_repos": [
@@ -1870,9 +1875,9 @@
           "stars": 0,
           "forks": 0,
           "language": "TypeScript",
-          "pushed_at": "2026-12-19T18:23:01Z",
+          "pushed_at": "2026-12-21T18:21:46Z",
           "url": "https://github.com/PRAJEENS2024/swiggy-campussquad",
-          "homepage": null
+          "homepage": "https://swiggy-campussquad.vercel.app"
         },
         {
           "name": "PRAJEENS2024",
@@ -1880,7 +1885,7 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "pushed_at": "2026-12-19T17:13:02Z",
+          "pushed_at": "2026-12-20T17:26:31Z",
           "url": "https://github.com/PRAJEENS2024/PRAJEENS2024",
           "homepage": null
         },
@@ -1931,12 +1936,6 @@
           "repo": "PRAJEENS2024/swiggy-campussquad",
           "action": "Pushed updates",
           "url": "https://github.com/PRAJEENS2024/swiggy-campussquad"
-        },
-        {
-          "date": "2026-12-17",
-          "repo": "PRAJEENS2024/swiggy-campussquad",
-          "action": "Pushed updates",
-          "url": "https://github.com/PRAJEENS2024/swiggy-campussquad"
         }
       ]
     },
@@ -1946,7 +1945,7 @@
       "easy": 358,
       "medium": 268,
       "hard": 15,
-      "profile_ranking": 128576,
+      "profile_ranking": 128632,
       "streak": 365,
       "total_active_days": 365,
       "contests_attended": 79,
@@ -2042,14 +2041,14 @@
       "total_stars": 0,
       "total_forks": 0,
       "followers": 0,
-      "total_contributions": 602,
-      "commits": 586,
+      "total_contributions": 632,
+      "commits": 616,
       "pull_requests": 0,
       "issues": 0,
       "reviews": 0,
       "current_streak": 1,
       "longest_streak": 9,
-      "active_days": 55,
+      "active_days": 56,
       "monthly_contributions": [
         {
           "month": "2026-07",
@@ -2079,37 +2078,37 @@
         {
           "month": "2026-12",
           "label": "Dec",
-          "count": 246
+          "count": 284
         }
       ],
       "top_languages": [
         {
           "name": "TypeScript",
-          "bytes": 1849060,
-          "percent": 56.7,
+          "bytes": 1887793,
+          "percent": 57.2,
           "color": "#3178C6"
         },
         {
           "name": "Python",
           "bytes": 555492,
-          "percent": 17.0,
+          "percent": 16.8,
           "color": "#3572A5"
         },
         {
           "name": "JavaScript",
-          "bytes": 381656,
-          "percent": 11.7,
+          "bytes": 382038,
+          "percent": 11.6,
           "color": "#F1E05A"
         },
         {
           "name": "HTML",
           "bytes": 276158,
-          "percent": 8.5,
+          "percent": 8.4,
           "color": "#E34C26"
         },
         {
           "name": "CSS",
-          "bytes": 193548,
+          "bytes": 193885,
           "percent": 5.9,
           "color": "#563D7C"
         },
@@ -2129,12 +2128,6 @@
       "recent_events": [
         {
           "date": "2026-12-19",
-          "repo": "PRAJEENS2024/swiggy-campussquad",
-          "action": "Pushed updates",
-          "url": "https://github.com/PRAJEENS2024/swiggy-campussquad"
-        },
-        {
-          "date": "2026-12-17",
           "repo": "PRAJEENS2024/swiggy-campussquad",
           "action": "Pushed updates",
           "url": "https://github.com/PRAJEENS2024/swiggy-campussquad"
@@ -3965,6 +3958,11 @@
           "date": "2026-12-20",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 38,
+          "level": 2
         }
       ]
     },
@@ -3976,7 +3974,7 @@
         "easy": 358,
         "medium": 268,
         "hard": 15,
-        "profile_ranking": 128576,
+        "profile_ranking": 128632,
         "streak": 365,
         "total_active_days": 365,
         "contests_attended": 79,
