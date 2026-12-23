@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-22</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-23</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -120,11 +120,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-23` | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) |
 | `2026-12-22` | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) |
 | `2026-12-19` | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) |
 | `2026-12-16` | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) |
 | `2026-12-15` | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) |
-| `2026-12-15` | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---
