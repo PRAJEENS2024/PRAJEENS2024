@@ -81,7 +81,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 <p align="center">
   <img src="./assets/svg/contribution-heatmap.svg" alt="GitHub 52-Week Contribution Calendar" width="100%" />
 </p>
-<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-27</sub></p>
+<p align="center"><sub>Source: GitHub GraphQL API · Last data change: 2026-12-28</sub></p>
 <!-- AUTO-GENERATED-END: github-stats -->
 
 ---
@@ -94,7 +94,7 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 </p>
 
 <p align="center">
-  <strong>Verified Solved Total:</strong> <code>2,713+</code><br/><br/>
+  <strong>Verified Solved Total:</strong> <code>2,714+</code><br/><br/>
   <a href="https://leetcode.com/u/PRAJEEN24" title="LeetCode"><img src="./assets/svg/logos/leetcode.svg" width="34" height="34" alt="LeetCode" /></a>&nbsp;&nbsp;
   <a href="https://www.skillrack.com/faces/resume.xhtml?id=515303&amp;key=3742f907d9a4a34167e0c70e8dfe04481e54470b" title="SkillRack"><img src="./assets/svg/logos/skillrack.svg" width="34" height="34" alt="SkillRack" /></a>&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/prajeens" title="CodeChef"><img src="./assets/svg/logos/codechef.svg" width="34" height="34" alt="CodeChef" /></a>&nbsp;&nbsp;
@@ -120,11 +120,11 @@ I'm **Prajeen S**, an Electronics and Communication Engineering student at **Sri
 
 | Date | Problem |
 | :--- | :--- |
+| `2026-12-28` | [Tenth Line](https://leetcode.com/problems/tenth-line/) |
+| `2026-12-28` | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) |
 | `2026-12-27` | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) |
 | `2026-12-26` | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) |
 | `2026-12-23` | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) |
-| `2026-12-22` | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) |
-| `2026-12-19` | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) |
 <!-- AUTO-GENERATED-END: activity -->
 
 ---
